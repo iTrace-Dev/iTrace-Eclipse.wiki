@@ -41,3 +41,6 @@ To start a tracking session, ensure that the iTrace Eclipse Plugin is connected 
 When you are **completely** finished with data collection from your subject, stop the tracker using the iTrace Core application and then click 'Disconnect' on the iTrace Eclipse plugin. 
 
 **NOTE: Closing Eclipse without disconnecting will leave you with invalid XML.**
+
+## Other Features
+The `highlight tokens` feature highlights the source code tokens being viewed on the screen in real time while tracking. This feature is not intended for use during an actual study and is only intended as a demo feature.
