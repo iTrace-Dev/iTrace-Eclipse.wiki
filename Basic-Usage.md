@@ -1,33 +1,43 @@
 ## Basic Usage
 1) Open Eclipse
-2) Open the project you will run eye tracking on
-3) Configure socket port if required
-4) Connect to Core
-5) Start Tracking using the iTrace Core
-6) Stop Tracking using the iTrace Core
-7) Disconnect from the Core
-    * **Always disconnect before closing Eclipse to ensure all XML tags in the output data are properly closed**
+1) Open the source code project to use during the study
+1) Connect to Core
+1) Use iTrace Core to Start Tracking
+1) Use iTrace Core to Stop Tracking
+1) Disconnect from the Core
+    * **You MUST disconnect the iTrace Eclipse plugin before closing Eclipse the output data is complete**
 
 ## Before You Begin
-To get eye tracking data, this plugin uses the iTrace-Core. You must have this program installed before you can use the extension. It is available here: https://github.com/iTrace-Dev/iTrace-Core
+The iTrace Eclipse plugin requires the iTrace Core application to interface with the eye tracking hardware. An installer for the latest version of the iTrace Core can be downloaded from: [http://www.i-trace.org/downloads/](http://www.i-trace.org/downloads/).
 
-Ensure the iTrace Eclipse Plugin has been installed as described here, [[Installing the iTrace Eclipse Plugin]]
+For help with installing the iTrace Eclipse plugin, please read the [[Installing the iTrace Eclipse Plugin]] document for instructions.
 
 ## Viewing the iTrace Eclipse Plugin Window
-You should see an iTrace window pane with controls if you have used it before. If it is your first time using the tool, click "Open Perspective" icon and select "iTrace" from the list of available perspectives.
+If the iTrace Eclipse Plugin window is not visible, you can open it using the following steps:
+1) In the Eclipse menu go to `Window->Perspective->Open Perspective` and click `Other`
+1) In the "Open Perspective Menu" select `iTrace` from the list of available perspectives
+1) Click `Open`
+
+Once the iTrace Eclipse Plugin window is open you can dock it in the editor and it should remain visible on subsequent launches of the Eclipse IDE.
 
 ## Changing the Socket Port
-The socket port number setting can be found by going to Window > Preferences and from that menu clicking on iTrace. You can change the socket port number to your desired value and click Apply. 
+If you have changed the Socket communicate port number in the iTrace Core application, you will need to set the iTrace Eclipse plugin socket to listen for data on the same port number. You can edit the socket port number setting using the following steps:
+1) In the Eclipse menu go to `Window` and click `Preferences`
+1) From the Eclipse preferences window click on `iTrace`
+1) Change the socket port number to your desired value (must be between 1025 and 65535)
+1) Click `Apply`
 
-This change goes into effect when you click the 'Connect to Core' button so do this before beginning a session. Ensure all socket port changes are also done to the iTrace Core Application. Mismatched socket ports will result in you being unable to connect the two tools.
+Changes to the socket port setting go into effect when the 'Connect to Core' button is clicked on the iTrace Eclipse Plugin. If iTrace Core and the iTrace Eclipse Plugin socket port values are not the same, the tools will not be able to communicate.
 
 ## Connecting to iTrace Core
-The iTrace Eclipse plugin window contains a button labeled 'Connect to Core'. Clicking it will prompt the plugin to attempt to connect to the socket port specified in your iTrace Settings. Once successfully connected the button text will change to say 'Disconnect'.
+With the iTrace Core open, the iTrace Eclipse Plugin can be connected by clicking the `Connect to Core` button found on the iTrace Eclipse Plugin window. When the iTrace Eclipse Plugin is successfully connected, the button text will change to `Disconnect`.
 
-iTrace Core must be running to successfully connect to it and must be using the the same socket port that iTrace Eclipse Plugin is using. 
+**NOTE: iTrace Core must be running before attempting to connect the iTrace Eclipse Plugin and both applications must be using same socket port setting value.**
 
-## Recording Data
-Start and stop data collection using the iTrace Core application. You can continue to record new sessions without reconnecting the plugin by choosing Start Tracking again after you Stop Tracking as long as you have not disconnected the plugin yet. Starting a new session causes the plugin to end the current session, close the session output file, and create a new session and output file.
+## Starting and Stopping a Tracking Session
+To start a tracking session, ensure that the iTrace Eclipse Plugin is connected and then click the `Start Tracking` button on the iTrace Core application. When the session is complete, click `Stop Tracking` on the iTrace Core application. If you intend to start another tracking session, it is **NOT** necessary to disconnect the iTrace Eclipse Plugin from iTrace Core. A new session can be started by clicking `Start Tracking` again on iTrace Core.
 
 ## Disconnect from iTrace Core 
-If you are completely finished with data collection from your subject, stop the tracker using the iTrace Core application and then click 'Disconnect' on the plugin. Closing Eclipse without disconnecting will leave you with invalid XML. 
+When you are **completely** finished with data collection from your subject, stop the tracker using the iTrace Core application and then click 'Disconnect' on the iTrace Eclipse plugin. 
+
+**NOTE: Closing Eclipse without disconnecting will leave you with invalid XML.**
