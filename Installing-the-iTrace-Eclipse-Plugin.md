@@ -1,7 +1,11 @@
 ## Software Dependencies
 * Windows 10 x64
 * Eclipse Photon/2019
+* Java
 * iTrace Core
+
+## System Requirements
+System requirements for using the iTrace Eclipse Plugin are the same as the requirements for the eye tracker you intend to use. Please refer to your tracker vendor's documentation for exact specifications.
 
 ## Installing the iTrace Eclipse Plugin
 1) In Eclipse, click `Help -> Install New Software`
