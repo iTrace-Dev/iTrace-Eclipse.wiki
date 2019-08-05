@@ -15,7 +15,7 @@ For help with installing the iTrace Eclipse plugin, please read the [[Installing
 ## Viewing the iTrace Eclipse Plugin Window
 If the iTrace Eclipse Plugin window is not visible, you can open it using the following steps:
 1) In the Eclipse menu go to `Window->Perspective->Open Perspective` and click `Other`
-1) In the "Open Perspective Menu" select `iTrace` from the list of available perspectives
+1) In the "Open Perspective Menu" select `iTrace Eclipse Plugin` from the list of available perspectives
 1) Click `Open`
 
 Once the iTrace Eclipse Plugin window is open you can dock it in the editor and it should remain visible on subsequent launches of the Eclipse IDE.
@@ -23,7 +23,7 @@ Once the iTrace Eclipse Plugin window is open you can dock it in the editor and 
 ## Changing the Socket Port
 If you have changed the Socket communicate port number in the iTrace Core application, you will need to set the iTrace Eclipse plugin socket to listen for data on the same port number. You can edit the socket port number setting using the following steps:
 1) In the Eclipse menu go to `Window` and click `Preferences`
-1) From the Eclipse preferences window click on `iTrace`
+1) From the Eclipse preferences window click on `iTrace Eclipse Plugin`
 1) Change the socket port number to your desired value (must be between 1025 and 65535)
 1) Click `Apply`
 
