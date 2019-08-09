@@ -8,7 +8,7 @@
     * **You MUST disconnect the iTrace Eclipse plugin before closing Eclipse the output data is complete**
 
 ## Before You Begin
-The iTrace Eclipse plugin requires the iTrace Core application to interface with the eye tracking hardware. An installer for the latest version of the iTrace Core can be downloaded from: [http://www.i-trace.org/downloads/](http://www.i-trace.org/downloads/).
+The iTrace Eclipse plugin requires the iTrace Core application to interface with the eye tracking hardware. This will require iTrace Core version 0.1.0 and an installer for the latest version of the iTrace Core can be downloaded from: [http://www.i-trace.org/downloads/](http://www.i-trace.org/downloads/).
 
 For help with installing the iTrace Eclipse plugin, please read the [[Installing the iTrace Eclipse Plugin]] document for instructions.
 
