@@ -9,7 +9,7 @@ iTrace uses an update site to let people install the latest version. in order to
 7. Make a new update site project called "iTrace_site"
 8. add the iTrace feature project you just created, then click build all
 
-The update site has now been created, simpply place the folder of the update site project in an accessible place online and people will be able to download from it.
+The update site has now been created, simply place the folder of the update site project in an accessible place online and people will be able to download from it.
 
 ### Enabling Previous Releases
 
