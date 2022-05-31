@@ -8,7 +8,7 @@
     * **You MUST disconnect the iTrace Eclipse plugin before closing Eclipse the output data is complete**
 
 ## Before You Begin
-This iTrace Eclipse plugin requires iTrace Core v0.1.0 to be [downloaded](http://www.sdml.cs.kent.edu/itrace/alpha-0_1_0/iTrace-Core-Installer.exe) and installed before you use the extension.
+This iTrace Eclipse plugin requires iTrace Core v0.2.0 to be [downloaded](http://www.sdml.cs.kent.edu/itrace/alpha-0_1_0/iTrace-Core-Installer.exe) and installed before you use the extension.
 
 For help with installing the iTrace Eclipse plugin, please read the [[Installing the iTrace Eclipse Plugin]] document for instructions.
 
