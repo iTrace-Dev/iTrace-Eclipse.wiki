@@ -13,7 +13,7 @@ iTrace uses an update site to let people install the latest version. In order to
 The update site has now been created, simply place the folder of the update site project in an accessible place online and people will be able to download from it.
 
 ## Installing Apache IvyDE
-Note: Apache IvyDE, one of the required software, has been archived. To install IvyDE from archive:
+Note: [Apache IvyDE](https://ant.apache.org/ivy/ivyde/), one of the required software, has been discontinued and archived. To install IvyDE from archive:
 
 1. Click on Help -> Install New Software...
 2. Add new repository with the following link https://archive.apache.org/dist/ant/ivyde/updatesite/
