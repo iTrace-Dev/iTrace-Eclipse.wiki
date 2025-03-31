@@ -19,6 +19,7 @@ Note: [Apache IvyDE](https://ant.apache.org/ivy/ivyde/), one of the required sof
 2. Add new repository with the following link https://archive.apache.org/dist/ant/ivyde/updatesite/
 3. Check "Apache IvyDE Eclipse Plugins"
 4. Proceed by clicking Next.
+
 Apache IvyDE Resolve Visualizer may not be installed in the process. However, this will not affect the process as only IvyDE itself is required.
 
 ## Enabling Previous Releases
